@@ -3,44 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <title>Sobre Mí - Eliu Villanueva</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <center>
-        <header>
-            <h1>Sobre Mí</h1>
-            <nav><a href="index.html">← Volver al Inicio</a></nav>
-        </header>
-    </center>
-
-    <hr>
+    <nav><a href="Principal.html">← Volver al Inicio</a></nav>
 
     <main>
-        <br>
-        <table align="center" border="1" cellpadding="40" width="60%">
-            <tr>
-                <td align="center">
-                    <img src="tu-foto.jpg" alt="Foto de Eliu" width="200" style="border-radius: 50%;">
-                    <h2>¿Quién es Eliu Villanueva?</h2>
-                    <p align="justify">
-                        Aquí puedes escribir toda tu historia profesional. Explica cómo empezaste, qué es lo que más te gusta de tu trabajo y cuáles son tus metas a futuro. Al estar en un cuadro centrado, la lectura es mucho más cómoda.
-                    </p>
-                </td>
-            </tr>
-        </table>
+        <section class="full-section" style="background: var(--orange);">
+            <div class="badge" style="background: white; margin-bottom: 20px;">ESTUDIANTE</div>
+            <h1>¿Quién es Eliu Villanueva?</h1>
+            <p style="max-width: 700px; font-size: 1.2rem; font-weight: bold;">
+                Soy un estudiante de informática y desarrollador autodidacta, enfocado en descifrar la complejidad del Backend y la eficiencia de los datos.
+            </p>
+        </section>
 
-        <br><br>
+        <section class="full-section" style="background: var(--white);">
+            <img src="imagenes/info-foto.jpg" alt="Eliu Villanueva" 
+                 style="width: 60%; border: 5px solid var(--black); box-shadow: 15px 15px 0 var(--orange); margin-bottom: 40px;">
+            
+            <h2>Manejo de Datos y Algoritmos</h2>
+            <p style="max-width: 750px;">
+                Mi pasión reside en la arquitectura invisible de las aplicaciones. Me especializo en el diseño de algoritmos que no solo funcionan, sino que son escalables y rápidos. Mi curiosidad me ha llevado a explorar desde la lógica pura en Python hasta la robustez de Java, buscando siempre la mejor estructura para cada flujo de información.
+            </p>
+        </section>
 
-        <table align="center" border="1" cellpadding="20" width="40%">
-            <tr>
-                <td align="center">
-                    <h3>Mis Habilidades</h3>
-                    <p>HTML5 | CSS3 | JavaScript | Diseño UI</p>
-                </td>
-            </tr>
-        </table>
-        <br>
+        <section class="full-section" style="background: var(--gray);">
+            <h2>Mi Arsenal Tecnológico</h2>
+            <div style="display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; margin-top: 30px;">
+                <div class="card" style="flex: none; width: 200px; background: white;">
+                    <h3>Lenguajes</h3>
+                    <p>Python, Java, HTML5, CSS3</p>
+                </div>
+                <div class="card" style="flex: none; width: 200px; background: white;">
+                    <h3>Sistemas</h3>
+                    <p>Linux (Kernel, Terminal, Scripts)</p>
+                </div>
+                <div class="card" style="flex: none; width: 200px; background: white;">
+                    <h3>Herramientas</h3>
+                    <p>Git, GitHub, VS Code</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="full-section" style="background: var(--black); color: var(--white);">
+            <h2 style="color: var(--orange);">Próximos Pasos</h2>
+            <p style="max-width: 650px;">
+                Mi camino de aprendizaje no se detiene. Actualmente me preparo para dominar <b>Pandas</b> para el análisis profundo de datos y <b>Django</b> para la creación de sistemas backend de alto nivel. Mi meta es la excelencia técnica en ciberseguridad y arquitectura de software.
+            </p>
+        </section>
     </main>
 
+    <footer>
+        <p>Eliu Villanueva | "El código es la respuesta"</p>
+    </footer>
 </body>
 </html>

@@ -1,0 +1,129 @@
+/* --- FUENTE LOCAL --- */
+
+:root {
+    --orange: #F59D42;
+    --black: #000000;
+    --white: #ffffff;
+    --gray: #f4f4f4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+nav {
+    background: var(--black);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    text-transform: uppercase;
+}
+
+.hero-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    background-color: var(--orange);
+    padding: 80px 5%;
+    min-height: 80vh;
+    border-bottom: 5px solid var(--black);
+}
+
+.hero-text h1 {
+    font-family: 'TituloPortafolio', sans-serif;
+    font-size: clamp(4rem, 15vw, 10rem);
+    line-height: 0.8;
+    letter-spacing: -5px;
+}
+
+.hero-text h2 {
+    font-size: 2rem;
+    background: var(--white);
+    padding: 10px 20px;
+    margin-top: 20px;
+    display: inline-block;
+    border: 3px solid var(--black);
+    box-shadow: 5px 5px 0 var(--black);
+}
+
+.hero-img img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: 10px solid var(--white);
+    box-shadow: 15px 15px 0 var(--black);
+    object-fit: cover;
+}
+
+.full-section {
+    width: 100vw;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 10%;
+    border-bottom: 5px solid var(--black);
+    text-align: center;
+    text-decoration: none;
+    color: var(--black);
+    transition: background 0.3s;
+}
+
+.full-section:hover {
+    background-color: #fff5e6;
+}
+
+.full-section h2 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.project-item {
+    width: 100%;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+.censored-img {
+    width: 80%;
+    height: 400px;
+    object-fit: cover;
+    filter: blur(10px);
+    border: 5px solid var(--black);
+    margin: 20px 0;
+    transition: filter 0.5s;
+}
+
+.lang-tag {
+    background: var(--orange);
+    color: var(--black);
+    padding: 5px 15px;
+    font-weight: bold;
+    border: 2px solid var(--black);
+}
+
+footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 50px;
+    text-align: center;
+}
